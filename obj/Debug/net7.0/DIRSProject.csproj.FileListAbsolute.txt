@@ -1,0 +1,14 @@
+C:\Users\Ashly\DIRSProject\bin\Debug\net7.0\DIRSProject.exe
+C:\Users\Ashly\DIRSProject\bin\Debug\net7.0\DIRSProject.deps.json
+C:\Users\Ashly\DIRSProject\bin\Debug\net7.0\DIRSProject.runtimeconfig.json
+C:\Users\Ashly\DIRSProject\bin\Debug\net7.0\DIRSProject.dll
+C:\Users\Ashly\DIRSProject\bin\Debug\net7.0\DIRSProject.pdb
+C:\Users\Ashly\DIRSProject\obj\Debug\net7.0\DIRSProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ashly\DIRSProject\obj\Debug\net7.0\DIRSProject.AssemblyInfoInputs.cache
+C:\Users\Ashly\DIRSProject\obj\Debug\net7.0\DIRSProject.AssemblyInfo.cs
+C:\Users\Ashly\DIRSProject\obj\Debug\net7.0\DIRSProject.csproj.CoreCompileInputs.cache
+C:\Users\Ashly\DIRSProject\obj\Debug\net7.0\DIRSProject.dll
+C:\Users\Ashly\DIRSProject\obj\Debug\net7.0\refint\DIRSProject.dll
+C:\Users\Ashly\DIRSProject\obj\Debug\net7.0\DIRSProject.pdb
+C:\Users\Ashly\DIRSProject\obj\Debug\net7.0\DIRSProject.genruntimeconfig.cache
+C:\Users\Ashly\DIRSProject\obj\Debug\net7.0\ref\DIRSProject.dll
